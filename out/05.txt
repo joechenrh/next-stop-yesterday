@@ -1,0 +1,11 @@
+0000   /   05   /   BOARDING AT People's Square
+
+I waited by Exit 1. You waited by Exit 3.
+We both brought the same evening paper.
+
+ink        rose       print      page
+square     red        letter     north
+stair      headline   door       gate
+bloom      east       type       bench
+
+TORN EDGE   .#.#.#   ->    (# tooth / . notch)
