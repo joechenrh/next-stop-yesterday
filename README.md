@@ -22,7 +22,12 @@ The morning crew dismissed it as a Y2K error. Both ledgers were erased.
 
 Inside the suitcase was a letter that had never been delivered.
 
-**Who was it for?**
+The clerk kept the name private. Only a claim code went into the register.
+
+**What was the claim code?**
+
+Two records survived the night. The suitcase holds the figures.
+The [return timetable](return.txt) tells you how the clerk read them.
 
 ## Witness statements
 

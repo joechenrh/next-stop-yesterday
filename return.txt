@@ -1,0 +1,16 @@
+SHANGHAI    /    LOST PROPERTY    /    RETURN SERVICE
+
+The clerk took a different train home.
+Three levels. One stop per minute. At either end, turn back.
+
+             00  01  02  03  04  05  06  07  08  ...
+STREET        *               *               *
+CONCOURSE         *       *       *       *
+PLATFORM              *               *
+
+His typewriter printed one line per level, from street to platform.
+One keystroke per stop, even for a space. The bars are the margins.
+
+|MOHNIOLDA EODMB MCR T RGT OL RTTLREXG  EJ H C|
+|D FTEISRPINARAYTKN/RA N EIA YEFO AHTAKI UNSATN IHB/BT ETT IH  W OECS E IISPRBT  ONWTOTSAE|
+|5  CT E E DECLTRE CNRTIW  HFOG/OWAHDTEY/IIUPS|
