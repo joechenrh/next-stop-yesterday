@@ -30,3 +30,4 @@ Inside the suitcase was a letter that had never been delivered.
 > The clock above the stairs had stopped.  
 > Someone had drawn a door in the dust.  
 > There were two sets of footprints on the steps.  
+> They came down from different exits.  
