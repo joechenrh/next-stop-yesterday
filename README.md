@@ -34,3 +34,4 @@ Inside the suitcase was a letter that had never been delivered.
 > At the yellow line they became one.  
 > I saw a paper ticket turn over in the wind.  
 > There was writing on both sides.  
+> I only saw the side that said yesterday.  
