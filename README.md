@@ -32,3 +32,4 @@ Inside the suitcase was a letter that had never been delivered.
 > There were two sets of footprints on the steps.  
 > They came down from different exits.  
 > At the yellow line they became one.  
+> I saw a paper ticket turn over in the wind.  
