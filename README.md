@@ -1,0 +1,28 @@
+# Next Stop, Yesterday
+
+`SHANGHAI · LINE 1 · 31 DEC 1999`
+
+On the last night of 1999, as the crowds on the Bund counted down to midnight,
+a train pulled into the station beneath People's Square.
+
+It wasn't on the timetable.
+
+All its windows were dark except one.
+
+There was no driver. No passengers. Just a suitcase on a seat that was still warm.
+
+```text
+23:59:57    SERVICE ........... 0000
+23:59:58    PASSENGERS ........ 06
+23:59:59    DESTINATION ....... --
+00:00:00    PROPERTY FOUND .... 01
+```
+
+The morning crew dismissed it as a Y2K error. Both ledgers were erased.
+
+Inside the suitcase was a letter that had never been delivered.
+
+**Who was it for?**
+
+## Witness statements
+
