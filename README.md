@@ -27,3 +27,4 @@ Inside the suitcase was a letter that had never been delivered.
 ## Witness statements
 
 > I heard the rails sing before the bell rang.  
+> The clock above the stairs had stopped.  
