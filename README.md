@@ -35,3 +35,6 @@ Inside the suitcase was a letter that had never been delivered.
 > I saw a paper ticket turn over in the wind.  
 > There was writing on both sides.  
 > I only saw the side that said yesterday.  
+
+*The signatures are gone. The initials remain.*  
+*Someone must be to blame.*
